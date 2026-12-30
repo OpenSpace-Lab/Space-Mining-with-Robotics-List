@@ -49,6 +49,7 @@
 <sup>9</sup>China University of Mining and Technology-Beijing
 
 
+
 <sup>10</sup>WAYTOUS
 <sup>11</sup>OpenSpace Lab
 
@@ -61,7 +62,7 @@
 <div align="center">
 
 [![arXiv](https://img.shields.io/badge/arXiv-2608.21358-b31b1b.svg)](https://arxiv.org/pdf/2608.21358)
-
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 </div>
 
 <br>
